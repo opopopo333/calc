@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+  <!-- ВЫРАЖЕНИЕ -->
+  <TextView
+      android:id="@+id/operation"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_weight="1"
+      android:text=""
+      android:textColor="#FFFFFF"
+      android:textSize="40sp"
+      android:gravity="end|bottom"
+      android:padding="16dp"/>
+
+  <!-- РЕЗУЛЬТАТ -->
+  <TextView
+      android:id="@+id/result"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_weight="1"
+      android:text=""
+      android:textColor="#AAAAAA"
+      android:textSize="30sp"
+      android:gravity="end|top"
+      android:padding="16dp"/>
+
+  <!-- КНОПКИ -->
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_weight="3"
+      android:orientation="vertical">
+
+    <!-- ROW 1 -->
+    <LinearLayout style="@style/Row">
+      <TextView android:id="@+id/b_clear" style="@style/Btn" android:text="C"/>
+      <TextView android:id="@+id/b_back" style="@style/Btn" android:text="⌫"/>
+      <TextView android:id="@+id/b_div" style="@style/Btn" android:text="/"/>
+      <TextView android:id="@+id/b_mul" style="@style/Btn" android:text="*"/>
+    </LinearLayout>
+
+    <!-- ROW 2 -->
+    <LinearLayout style="@style/Row">
+      <TextView android:id="@+id/b_7" style="@style/Btn" android:text="7"/>
+      <TextView android:id="@+id/b_8" style="@style/Btn" android:text="8"/>
+      <TextView android:id="@+id/b_9" style="@style/Btn" android:text="9"/>
+      <TextView android:id="@+id/b_sub" style="@style/Btn" android:text="-"/>
+    </LinearLayout>
+
+    <!-- ROW 3 -->
+    <LinearLayout style="@style/Row">
+      <TextView android:id="@+id/b_4" style="@style/Btn" android:text="4"/>
+      <TextView android:id="@+id/b_5" style="@style/Btn" android:text="5"/>
+      <TextView android:id="@+id/b_6" style="@style/Btn" android:text="6"/>
+      <TextView android:id="@+id/b_add" style="@style/Btn" android:text="+"/>
+    </LinearLayout>
+
+    <!-- ROW 4 -->
+    <LinearLayout style="@style/Row">
+      <TextView android:id="@+id/b_1" style="@style/Btn" android:text="1"/>
+      <TextView android:id="@+id/b_2" style="@style/Btn" android:text="2"/>
+      <TextView android:id="@+id/b_3" style="@style/Btn" android:text="3"/>
+      <TextView android:id="@+id/b_eq" style="@style/BtnEq" android:text="="/>
+    </LinearLayout>
+
+    <!-- ROW 5 -->
+    <LinearLayout style="@style/Row">
+      <TextView android:id="@+id/b_0" style="@style/Btn" android:text="0"/>
+      <TextView android:id="@+id/b_dot" style="@style/Btn" android:text="."/>
+    </LinearLayout>
+
+  </LinearLayout>
+
+</LinearLayout>
